@@ -1,0 +1,64 @@
+<div class="max-w-5xl mx-auto px-6 py-12">
+
+    <header class="text-center py-16">
+        <h1 class="text-4xl font-extrabold text-gray-900 sm:text-5xl">
+            Welcome to <span class="text-blue-600">MyStore</span>
+        </h1>
+        <p class="mt-4 text-lg text-gray-500">
+            Simple, fast, and high-quality products delivered to you.
+        </p>
+        <div class="mt-8">
+            <!-- 
+            Query Params
+             -->
+            <a routerLink="/profile" [queryParams]="{name:'dipak',email:'dipak@gmail.com'}"
+                class="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition">
+                Go To Profile (RouterLink with QueryParams)
+            </a>
+            <br>
+            <button (click)="goToProfile()"
+                class="bg-blue-600 text-white px-8 py-3 mt-5 rounded-full font-semibold hover:bg-blue-700 transition">
+                Go To Profile (BUTTON with QueryParams)
+            </button>
+
+            <br>
+
+            <!-- 
+            Route Params
+             -->
+            <!-- <a routerLink="/about/dipak"
+                class="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition">
+                Go To About (Route Params)
+            </a> -->
+            <a [routerLink]="['/about','Dipak','Chaudhari']"
+                class="bg-blue-600 text-white px-8 py-3 mt-5  rounded-full font-semibold hover:bg-blue-700 transition">
+                Go To About (Route Params)
+            </a>
+              <button (click)="goToAbout()"
+                class="bg-blue-600 text-white px-8 py-3 mt-5  rounded-full font-semibold hover:bg-blue-700 transition">
+                Go To Profile (BUTTON with Route Params)
+            </button>
+        </div>
+    </header>
+
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+        <div class="bg-gray-50 p-6 rounded-xl border border-gray-100 text-center">
+            <div class="text-3xl mb-3">🚀</div>
+            <h3 class="font-bold text-gray-800">Fast Shipping</h3>
+            <p class="text-sm text-gray-500 mt-2">Delivered in 24 hours.</p>
+        </div>
+
+        <div class="bg-gray-50 p-6 rounded-xl border border-gray-100 text-center">
+            <div class="text-3xl mb-3">💎</div>
+            <h3 class="font-bold text-gray-800">Premium Quality</h3>
+            <p class="text-sm text-gray-500 mt-2">Selected by experts.</p>
+        </div>
+
+        <div class="bg-gray-50 p-6 rounded-xl border border-gray-100 text-center">
+            <div class="text-3xl mb-3">🛡️</div>
+            <h3 class="font-bold text-gray-800">Secure Payment</h3>
+            <p class="text-sm text-gray-500 mt-2">Safe and encrypted.</p>
+        </div>
+    </section>
+
+</div>

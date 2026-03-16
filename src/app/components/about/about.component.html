@@ -1,0 +1,53 @@
+<div class="max-w-4xl mx-auto px-6 py-16">
+  
+  <header class="text-center mb-16">
+    <h1 class="text-4xl font-extrabold text-gray-900 sm:text-5xl">
+      About {{name()}} {{lastname()}}<span class="text-blue-600">MyStore</span>
+    </h1>
+    <p class="mt-4 text-xl text-gray-500 max-w-2xl mx-auto">
+      We believe that quality products shouldn't come with a premium price tag.
+    </p>
+  </header>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-20">
+    <div class="bg-gray-100 h-64 rounded-2xl flex items-center justify-center text-gray-400">
+      <span class="text-sm italic">Our Office / Team Photo</span>
+    </div>
+    <div class="space-y-4">
+      <h2 class="text-2xl font-bold text-gray-900">Our Story</h2>
+      <p class="text-gray-600 leading-relaxed">
+        Started in 2024, MyStore began as a small project to bridge the gap between high-end quality and everyday affordability.
+      </p>
+      <p class="text-gray-600 leading-relaxed">
+        We personally vet every supplier and test every product to ensure that what arrives at your door is nothing short of excellent.
+      </p>
+    </div>
+  </div>
+
+  <section class="border-t border-gray-100 pt-16">
+    <h2 class="text-2xl font-bold text-gray-900 text-center mb-10">Why Choose Us?</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
+      <div class="text-center">
+        <div class="font-bold text-blue-600 text-lg">100% Quality</div>
+        <p class="text-sm text-gray-500 mt-2">Every item is hand-checked for defects.</p>
+      </div>
+      <div class="text-center">
+        <div class="font-bold text-blue-600 text-lg">Ethical Sourcing</div>
+        <p class="text-sm text-gray-500 mt-2">We work with partners who care for people.</p>
+      </div>
+      <div class="text-center">
+        <div class="font-bold text-blue-600 text-lg">Fast Support</div>
+        <p class="text-sm text-gray-500 mt-2">Real humans, ready to help you 24/7.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="mt-20 text-center bg-blue-50 p-10 rounded-3xl">
+    <h3 class="text-xl font-bold text-gray-900">Join our journey</h3>
+    <p class="text-gray-600 mt-2 mb-6">Explore our latest arrivals today.</p>
+    <a routerLink="/products" class="bg-gray-900 text-white px-8 py-3 rounded-xl font-semibold hover:bg-black transition">
+      View Products
+    </a>
+  </div>
+
+</div>

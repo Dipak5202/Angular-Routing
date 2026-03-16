@@ -1,0 +1,56 @@
+<!-- 
+
+<ul style="display: flex;">
+  <li><a routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" routerLink="/">Home</a></li>
+  <li><a routerLinkActive="active" routerLink="/login">Login</a></li>
+  <li><a routerLinkActive="active" routerLink="/about">About</a></li>
+  <li><a routerLinkActive="active" routerLink="/profile">Profile</a></li>
+</ul> -->
+
+<nav class="bg-white px-6 py-4 shadow-sm">
+    <ul class="flex items-center gap-8 font-medium text-gray-600">
+
+        <li>
+            <a routerLink="/" routerLinkActive="text-blue-600 border-b-2 border-blue-600"
+                [routerLinkActiveOptions]="{ exact: true }" class="pb hover:text-blue-500 transition-colors">
+                Home
+            </a>
+        </li>
+
+        <li>
+            <a routerLink="/login" routerLinkActive="text-blue-600 border-b-2 border-blue-600"
+                class="pb-1 hover:text-blue-500 transition-colors">
+                Login
+            </a>
+        </li>
+
+        <li>
+            <a routerLink="/about" routerLinkActive="text-blue-600 border-b-2 border-blue-600"
+                class="pb-1 hover:text-blue-500 transition-colors">
+                About
+            </a>
+        </li>
+
+        <li>
+            <a routerLink="/profile" routerLinkActive="text-blue-600 border-b-2 border-blue-600"
+                class="pb-1 hover:text-blue-500 transition-colors">
+                Profile
+            </a>
+        </li>
+
+        <li>
+            <a routerLink="/users" routerLinkActive="text-blue-600 border-b-2 border-blue-600"
+                class="pb-1 hover:text-blue-500 transition-colors">
+                Users
+            </a>
+        </li>
+
+        <li>
+            <a routerLink="/settings" routerLinkActive="text-blue-600 border-b-2 border-blue-600"
+                class="pb-1 hover:text-blue-500 transition-colors">
+                Settings
+            </a>
+        </li>
+
+    </ul>
+</nav>
